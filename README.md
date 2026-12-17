@@ -8,7 +8,7 @@ MiniFANM (Feedforward Action Neural Motion) is a compact neural locomotion contr
 
 <p>
 <a href="https://youtu.be/05u0-R_fWy8"><img src="./minifanm-go2-flat-oblique.jpg" alt="Unitree Go2 Flat: MiniFANM and reference controller" width="49%"></a>
-<a href="https://youtu.be/05u0-R_fWy8"><img src="./minifanm-go2-rough-stairs.jpg" alt="Unitree Go2 Rough: MiniFANM on uneven terrain" width="49%"></a>
+<a href="https://youtu.be/05u0-R_fWy8"><img src="./minifanm-go2-rough-stairs-support.jpg" alt="Unitree Go2 Rough: MiniFANM on uneven terrain" width="49%"></a>
 </p>
 
 [Go2 Flat & Rough demo](https://youtu.be/05u0-R_fWy8) · [Latency demo](https://youtu.be/QZVoLThkAaI) · [Foot-slip demo](https://youtu.be/m-wy3sCKjB0)
