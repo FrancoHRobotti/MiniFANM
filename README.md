@@ -1,30 +1,44 @@
-# MiniFANM
+# MiniFANM Benchmarks
 
 **Less compute for locomotion. More room for onboard intelligence.**
 
-MiniFANM (Feedforward Action Neural Motion) is a compact neural locomotion controller trained through reinforcement learning. Its actor turns each observation into the robot’s next action. The goal is to leave more onboard computing capacity for perception, navigation and other tasks.
+MiniFANM (Feedforward Action Neural Motion) is a compact neural locomotion controller trained through reinforcement learning. Its actor turns each observation into the robot’s next action, freeing onboard compute for perception, navigation and other tasks.
 
-[Watch the introduction](https://www.linkedin.com/feed/update/urn:li:activity:7538028210027094016/) · [Watch the latency illustration](https://www.linkedin.com/feed/update/urn:li:activity:7538105683028770816/)
+[![Watch MiniFANM on Go2 Flat and Rough](https://i.ytimg.com/vi/05u0-R_fWy8/hqdefault.jpg)](https://youtu.be/05u0-R_fWy8)
 
-## Unitree Go2 in MuJoCo
+[Go2 Flat & Rough demo](https://youtu.be/05u0-R_fWy8) · [Latency demo](https://youtu.be/QZVoLThkAaI) · [Foot-slip demo](https://youtu.be/m-wy3sCKjB0)
 
-I used mjlab to compare MiniFANM with a reference multilayer perceptron (MLP) on two simulated Go2 tasks. Both controllers used the same task and reward function within each comparison.
+## Less compute for locomotion
 
-| Task | Reference MLP | MiniFANM | Fewer actor parameters |
+Unitree Go2 in MuJoCo (mjlab). MiniFANM and the reference multilayer perceptron (MLP) used the same task and reward function within each comparison.
+
+| Simulated task | Reference MLP | MiniFANM | Fewer actor parameters |
 | :--- | ---: | ---: | ---: |
 | Go2 Flat | 190,348 | 22,172 | **88.35%** |
 | Go2 Rough | 286,092 | 44,092 | **84.59%** |
 
-## Median inference latency on Go2 Flat
+[See the launch post](https://www.linkedin.com/feed/update/urn:li:activity:7538028210027094016/)
 
-On **Go2 Flat**, median inference latency fell from **219.06 µs** with the reference controller to **51.42 µs** with MiniFANM, a **76.53% reduction**. Both measurements include the CPU → GPU → CPU round trip on an NVIDIA T4.
+## Less time to compute the next action
 
-The grate scene illustrates where those microseconds can matter. If the new command is ready by the next motor update, the robot can begin shifting its foot onto firm ground on that cycle. The measured reduction applies to inference latency.
+| Go2 Flat inference | Reference MLP | MiniFANM | Reduction |
+| :--- | ---: | ---: | ---: |
+| Median latency | 219.06 µs | 51.42 µs | **76.53%** |
+
+Both measurements include the CPU → GPU → CPU round trip on an NVIDIA T4.
+
+[![Watch the latency illustration](https://i.ytimg.com/vi/QZVoLThkAaI/hqdefault.jpg)](https://youtu.be/QZVoLThkAaI)
+
+The grate scene illustrates how an earlier action can give the robot more room to react. [See the latency post](https://www.linkedin.com/feed/update/urn:li:activity:7538105683028770816/).
+
+## Foot slip in simulation
+
+[![Watch the foot-slip demo](https://i.ytimg.com/vi/m-wy3sCKjB0/hqdefault.jpg)](https://youtu.be/m-wy3sCKjB0)
 
 ## Integration and licensing
 
 Give your next idea room to run on your robot. MiniFANM is available for integration and licensing.
 
-[Contact Franco H. Robotti on LinkedIn](https://www.linkedin.com/in/franco-h-robotti-44662b386/) · [Follow the project on X](https://x.com/FRANHR14)
+[Contact Franco H. Robotti on LinkedIn](https://www.linkedin.com/in/franco-h-robotti-44662b386/) · [Follow MiniFANM on X](https://x.com/FRANHR14)
 
 *Space for Intelligence, Freedom for Innovation.*
