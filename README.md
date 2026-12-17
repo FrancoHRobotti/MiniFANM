@@ -6,7 +6,10 @@ MiniFANM (Feedforward Action Neural Motion) is a compact neural locomotion contr
 
 ## Benchmarks & Demos
 
-[![Watch MiniFANM on Go2 Flat and Rough](https://i.ytimg.com/vi/05u0-R_fWy8/hqdefault.jpg)](https://youtu.be/05u0-R_fWy8)
+<p>
+<a href="https://youtu.be/05u0-R_fWy8"><img src="./minifanm-go2-flat-rough.jpg" alt="Unitree Go2 Flat: MiniFANM and reference controller" width="49%"></a>
+<a href="https://youtu.be/05u0-R_fWy8"><img src="./minifanm-go2-rough.jpg" alt="Unitree Go2 Rough: MiniFANM on uneven terrain" width="49%"></a>
+</p>
 
 [Go2 Flat & Rough demo](https://youtu.be/05u0-R_fWy8) · [Latency demo](https://youtu.be/QZVoLThkAaI) · [Foot-slip demo](https://youtu.be/m-wy3sCKjB0)
 
@@ -29,13 +32,13 @@ Unitree Go2 in MuJoCo (mjlab). MiniFANM and the reference multilayer perceptron 
 
 Both measurements include the CPU → GPU → CPU round trip on an NVIDIA T4.
 
-[![Watch the latency illustration](https://i.ytimg.com/vi/QZVoLThkAaI/hqdefault.jpg)](https://youtu.be/QZVoLThkAaI)
+[![Watch the latency illustration](./minifanm-latency.jpg)](https://youtu.be/QZVoLThkAaI)
 
 The grate scene illustrates how an earlier action can give the robot more room to react. [See the latency post](https://www.linkedin.com/feed/update/urn:li:activity:7538105683028770816/).
 
 ### Foot slip in simulation
 
-[![Watch the foot-slip demo](https://i.ytimg.com/vi/m-wy3sCKjB0/hqdefault.jpg)](https://youtu.be/m-wy3sCKjB0)
+[![Watch the foot-slip demo](./minifanm-foot-slip.jpg)](https://youtu.be/m-wy3sCKjB0)
 
 ## Integration and licensing
 
