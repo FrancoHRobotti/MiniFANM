@@ -1,14 +1,16 @@
-# MiniFANM Benchmarks
+# MiniFANM
 
 **Less compute for locomotion. More room for onboard intelligence.**
 
 MiniFANM (Feedforward Action Neural Motion) is a compact neural locomotion controller trained through reinforcement learning. Its actor turns each observation into the robot’s next action, freeing onboard compute for perception, navigation and other tasks.
 
+## Benchmarks & Demos
+
 [![Watch MiniFANM on Go2 Flat and Rough](https://i.ytimg.com/vi/05u0-R_fWy8/hqdefault.jpg)](https://youtu.be/05u0-R_fWy8)
 
 [Go2 Flat & Rough demo](https://youtu.be/05u0-R_fWy8) · [Latency demo](https://youtu.be/QZVoLThkAaI) · [Foot-slip demo](https://youtu.be/m-wy3sCKjB0)
 
-## Less compute for locomotion
+### Less compute for locomotion
 
 Unitree Go2 in MuJoCo (mjlab). MiniFANM and the reference multilayer perceptron (MLP) used the same task and reward function within each comparison.
 
@@ -19,7 +21,7 @@ Unitree Go2 in MuJoCo (mjlab). MiniFANM and the reference multilayer perceptron 
 
 [See the launch post](https://www.linkedin.com/feed/update/urn:li:activity:7538028210027094016/)
 
-## Less time to compute the next action
+### Less time to compute the next action
 
 | Go2 Flat inference | Reference MLP | MiniFANM | Reduction |
 | :--- | ---: | ---: | ---: |
@@ -31,7 +33,7 @@ Both measurements include the CPU → GPU → CPU round trip on an NVIDIA T4.
 
 The grate scene illustrates how an earlier action can give the robot more room to react. [See the latency post](https://www.linkedin.com/feed/update/urn:li:activity:7538105683028770816/).
 
-## Foot slip in simulation
+### Foot slip in simulation
 
 [![Watch the foot-slip demo](https://i.ytimg.com/vi/m-wy3sCKjB0/hqdefault.jpg)](https://youtu.be/m-wy3sCKjB0)
 
